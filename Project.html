@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Create Product</h1>
+
+<div class="">
+    <form method="post">
+        {% csrf_token %}
+        <div class="">
+            <label for="product_name">Product Name</label>
+            <input type="text" name="product_name" id="product_name" value="{{ product.product_name }}" placeholder="Product Name">
+        </div>
+        <div class="">
+            <label for="quantity">Quantity</label>
+            <input type="number" name="quantity" id="quantity" value="{{ product.quantity }}" placeholder="Quantity">
+        </div>
+        <div class="">
+            <label for="price">Price</label>
+            <input type="number" name="price" id="price" value="{{ product.price }}" placeholder="Price">
+        </div>
+        <div class="">
+            <label for="description">Description</label>
+            <textarea type="text" name="description" id="description" placeholder="Description">{{ product.description }}</textarea>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
+
+
